@@ -37,11 +37,13 @@ class OptimizedSimpleArrayFormatter extends SimpleArrayFormatter
     }
 
     /**
+     * Returns an associative array for a select of several columns, and the plain column value for a select of one column.
+     *
      * @param array<mixed> $row
      *
-     * @return array<mixed>
+     * @return mixed
      */
-    public function getStructuredArrayFromRow(array $row): array
+    public function getStructuredArrayFromRow(array $row): mixed
     {
         if (count($this->preparedAsColumns) > 1 && count($row) > 1) {
             $finalRow = [];
